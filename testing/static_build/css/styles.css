@@ -1,0 +1,129 @@
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222.2 84% 4.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 84% 4.9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 84% 4.9%;
+  --primary: 221.2 83.2% 53.3%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --accent: 210 40% 96.1%;
+  --accent-foreground: 222.2 47.4% 11.2%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 221.2 83.2% 53.3%;
+  --radius: 0.75rem;
+  --success: 142.1 70.6% 45.3%;
+  --warning: 38 92% 50%;
+  --sidebar: 210 40% 98%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.gradient-header {
+  background: linear-gradient(135deg, hsl(var(--primary)) 0%, #1a365d 100%);
+}
+
+.gradient-primary {
+  background: linear-gradient(135deg, hsl(var(--primary)) 0%, #3b82f6 100%);
+}
+
+.bg-sidebar {
+  background-color: hsl(var(--sidebar));
+}
+
+.text-success {
+  color: hsl(var(--success));
+}
+
+.bg-success\/15 {
+  background-color: hsla(142.1, 70.6%, 45.3%, 0.15);
+}
+
+.text-warning {
+  color: hsl(var(--warning));
+}
+
+.bg-warning\/15 {
+  background-color: hsla(38, 92%, 50%, 0.15);
+}
+
+.bg-destructive\/10 {
+  background-color: hsla(0, 84.2%, 60.2%, 0.1);
+}
+
+.bg-destructive\/20 {
+  background-color: hsla(0, 84.2%, 60.2%, 0.2);
+}
+
+.bg-warning\/10 {
+  background-color: hsla(38, 92%, 50%, 0.1);
+}
+
+.bg-warning\/20 {
+  background-color: hsla(38, 92%, 50%, 0.2);
+}
+
+.bg-primary\/10 {
+  background-color: hsla(221.2, 83.2%, 53.3%, 0.1);
+}
+
+.bg-primary\/20 {
+  background-color: hsla(221.2, 83.2%, 53.3%, 0.2);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin 3s linear infinite;
+}
+
+/* Animations from Tailwind animate */
+.animate-in {
+  animation-duration: 0.2s;
+  animation-fill-mode: both;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-in {
+  animation-name: fade-in;
+}
+
+@keyframes slide-in-from-bottom {
+  from { transform: translateY(0.5rem); }
+  to { transform: translateY(0); }
+}
+
+.slide-in-from-bottom-2 {
+  animation-name: slide-in-from-bottom;
+}

@@ -1,0 +1,146 @@
+# Scope Document: React to Static HTML/CSS/JavaScript Conversion
+
+## 1. Objective
+
+The objective of this project is to convert an existing React-based frontend application into a static website using plain HTML, CSS, and JavaScript. The final output should preserve the visual design, responsiveness, and core functionality of the original React application without relying on React or any frontend frameworks.
+
+---
+
+## 2. Project Scope
+
+### 2.1 In Scope
+
+* Convert all React components into static HTML files
+* Extract and convert styling (CSS/SCSS/Styled Components) into standard CSS files
+* Replace React state and lifecycle logic with vanilla JavaScript
+* Maintain responsiveness across devices (desktop, tablet, mobile)
+* Ensure all UI/UX behaviors are preserved where feasible
+* Optimize assets (images, fonts, icons) for static usage
+* Create a structured folder hierarchy for deployment
+
+### 2.2 Out of Scope
+
+* Backend/API development or modification
+* Authentication system redesign
+* Complex client-side state management replication (unless explicitly required)
+* Migration to another framework (e.g., Vue, Angular)
+
+---
+
+## 3. Deliverables
+
+* Static HTML files (e.g., `index.html`, `about.html`, etc.)
+* CSS files (e.g., `styles.css`, `responsive.css`)
+* JavaScript files (e.g., `main.js`, `utils.js`)
+* Asset folder (images, fonts, icons)
+* Documentation for setup and usage
+* Mapping document (React components → HTML files)
+
+---
+
+## 4. Technical Approach
+
+### 4.1 Component Conversion
+
+* Each React component will be analyzed and converted into corresponding HTML sections or pages
+* JSX will be rewritten as standard HTML markup
+* Props will be replaced with static content or JavaScript-based dynamic rendering
+
+### 4.2 State & Logic Handling
+
+* React hooks (`useState`, `useEffect`, etc.) will be replaced with vanilla JavaScript
+* Event handling will be implemented using DOM event listeners
+* Dynamic behaviors (modals, tabs, dropdowns) will be recreated using JavaScript
+
+### 4.3 Routing Replacement
+
+* React Router-based navigation will be replaced with:
+
+  * Multiple HTML pages OR
+  * Anchor-based navigation (depending on project type)
+
+### 4.4 Styling Migration
+
+* Styled-components / CSS modules → consolidated CSS files
+* Maintain class naming consistency where possible
+* Ensure cross-browser compatibility
+
+---
+
+## 5. Folder Structure
+
+```
+/project-root
+│── index.html
+│── about.html
+│── contact.html
+│
+├── /css
+│   └── styles.css
+│
+├── /js
+│   └── main.js
+│
+├── /assets
+│   ├── images
+│   ├── fonts
+│   └── icons
+```
+
+---
+
+## 6. Functional Requirements
+
+* Navigation should work without page reload issues
+* All interactive elements (menus, sliders, modals) must function correctly
+* Forms (if any) should validate inputs using JavaScript
+* Mobile responsiveness must match the React version
+
+---
+
+## 7. Non-Functional Requirements
+
+* Fast load time (optimized static assets)
+* SEO-friendly HTML structure
+* Accessibility (basic WCAG compliance)
+* Cross-browser support (Chrome, Firefox, Safari, Edge)
+
+---
+
+## 8. Assumptions
+
+* The existing React codebase is stable and complete
+* Design and assets are finalized before conversion
+* No major feature changes during the conversion process
+
+---
+
+## 9. Risks & Mitigation
+
+| Risk                     | Mitigation                                   |
+| ------------------------ | -------------------------------------------- |
+| Loss of dynamic behavior | Recreate using JavaScript carefully          |
+| Styling inconsistencies  | Conduct visual regression testing            |
+| Complex state logic      | Simplify or simulate behavior where possible |
+
+---
+
+## 10. Acceptance Criteria
+
+* Pixel-perfect UI match with the React application
+* All core features function correctly without React
+* Code is clean, readable, and well-structured
+* Project runs directly in a browser without build tools
+
+---
+
+
+## 13. Notes
+
+* Priority should be given to maintaining UI consistency and usability
+* Avoid unnecessary JavaScript complexity
+* Keep the solution lightweight and maintainable
+
+---
+
+
